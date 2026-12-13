@@ -1,0 +1,16 @@
+<svg width="800" height="520" viewBox="0 0 800 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="520" fill="#EFE7DA"/>
+  <!-- Workshop Workbench -->
+  <rect x="70" y="300" width="660" height="32" rx="6" fill="#B5743E"/>
+  <rect x="110" y="332" width="34" height="140" rx="4" fill="#8C582B"/>
+  <rect x="656" y="332" width="34" height="140" rx="4" fill="#8C582B"/>
+  <!-- White Oak Planks Stacked & Marked -->
+  <rect x="130" y="236" width="440" height="28" rx="4" fill="#DFB282" stroke="#2C221E" stroke-width="2"/>
+  <rect x="145" y="266" width="480" height="30" rx="4" fill="#C68B59" stroke="#2C221E" stroke-width="2"/>
+  <!-- Carpenter Square & Pencil Marks -->
+  <path d="M470 150V266H590" stroke="#4A5D4E" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="240" cy="145" r="46" fill="#C68B59" fill-opacity="0.22"/>
+  <rect x="34" y="28" width="212" height="32" rx="16" fill="#4A5D4E"/>
+  <text x="140" y="49" text-anchor="middle" fill="#F7F4EF" font-family="ui-sans-serif, sans-serif" font-size="13" font-weight="700">STEP 01 · 재단 및 샌딩</text>
+  <text x="400" y="445" text-anchor="middle" fill="#5A4638" font-family="ui-sans-serif, sans-serif" font-size="16" font-weight="600">화이트오크 집성목 24T 판재 치수 재단 및 #220 샌딩 작업</text>
+</svg>

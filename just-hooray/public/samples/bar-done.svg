@@ -1,0 +1,16 @@
+<svg width="800" height="520" viewBox="0 0 800 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="520" fill="#FAF6EE"/>
+  <!-- Finished Home Cafe Bar Table -->
+  <rect x="130" y="205" width="540" height="28" rx="6" fill="#D4A373" stroke="#2C221E" stroke-width="2"/>
+  <rect x="165" y="233" width="26" height="225" rx="4" fill="#B5743E"/>
+  <rect x="609" y="233" width="26" height="225" rx="4" fill="#B5743E"/>
+  <rect x="191" y="388" width="418" height="16" rx="4" fill="#C68B59"/>
+  <!-- Coffee Drippers & Cup -->
+  <rect x="270" y="160" width="46" height="45" rx="6" fill="#2C221E"/>
+  <rect x="330" y="175" width="38" height="30" rx="8" fill="#F7F4EF" stroke="#2C221E" stroke-width="2"/>
+  <!-- Pendant Lamp -->
+  <line x1="400" y1="0" x2="400" y2="85" stroke="#2C221E" stroke-width="3"/>
+  <path d="M350 115C350 92 450 92 450 115H350Z" fill="#4A5D4E"/>
+  <rect x="34" y="28" width="184" height="32" rx="16" fill="#2C221E"/>
+  <text x="126" y="49" text-anchor="middle" fill="#F7F4EF" font-family="ui-sans-serif, sans-serif" font-size="13" font-weight="700">COMPLETED · 시공 완료</text>
+</svg>

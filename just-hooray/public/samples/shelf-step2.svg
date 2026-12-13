@@ -1,0 +1,21 @@
+<svg width="800" height="520" viewBox="0 0 800 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="520" fill="#F4EDE2"/>
+  <!-- Clamped Cabinet Frame Dry Fit -->
+  <rect x="160" y="135" width="480" height="225" rx="8" fill="#DFB282" stroke="#2C221E" stroke-width="3"/>
+  <line x1="320" y1="135" x2="320" y2="360" stroke="#2C221E" stroke-width="3"/>
+  <line x1="480" y1="135" x2="480" y2="360" stroke="#2C221E" stroke-width="3"/>
+  <!-- Bar Clamps -->
+  <rect x="120" y="185" width="560" height="12" rx="4" fill="#4A5D4E"/>
+  <rect x="120" y="295" width="560" height="12" rx="4" fill="#4A5D4E"/>
+  <rect x="128" y="168" width="22" height="46" rx="4" fill="#2C221E"/>
+  <rect x="650" y="168" width="22" height="46" rx="4" fill="#2C221E"/>
+  <rect x="128" y="278" width="22" height="46" rx="4" fill="#2C221E"/>
+  <rect x="650" y="278" width="22" height="46" rx="4" fill="#2C221E"/>
+  <!-- Level Tool -->
+  <rect x="295" y="102" width="210" height="22" rx="6" fill="#C68B59" stroke="#2C221E" stroke-width="2"/>
+  <rect x="382" y="106" width="36" height="14" rx="4" fill="#D9F0DC"/>
+  <circle cx="400" cy="113" r="4" fill="#4A5D4E"/>
+  <rect x="34" y="28" width="236" height="32" rx="16" fill="#4A5D4E"/>
+  <text x="152" y="49" text-anchor="middle" fill="#F7F4EF" font-family="ui-sans-serif, sans-serif" font-size="13" font-weight="700">STEP 02 · 공방 가조립 및 수평</text>
+  <text x="400" y="438" text-anchor="middle" fill="#5A4638" font-family="ui-sans-serif, sans-serif" font-size="16" font-weight="600">하부 수납장 도어 간격 2mm 맞춤 &amp; 클램핑 수평 점검</text>
+</svg>

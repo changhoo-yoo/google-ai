@@ -1,0 +1,35 @@
+<svg width="800" height="520" viewBox="0 0 800 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="520" fill="#F7F4EF"/>
+  <!-- Architectural Blueprint Grid -->
+  <g stroke="#DDD3C5" stroke-width="1" opacity="0.7">
+    <path d="M0 80H800M0 160H800M0 240H800M0 320H800M0 400H800"/>
+    <path d="M100 0V520M200 0V520M300 0V520M400 0V520M500 0V520M600 0V520M700 0V520"/>
+  </g>
+  <!-- 3D Isometric Wall Shelf & Cabinet -->
+  <g stroke="#2C221E" stroke-width="2.2" stroke-linejoin="round">
+    <!-- Upper Shelf 1 -->
+    <polygon points="180,120 560,72 620,98 240,146" fill="#E8D2B8"/>
+    <polygon points="180,120 240,146 240,164 180,138" fill="#C68B59"/>
+    <polygon points="240,146 620,98 620,116 240,164" fill="#B5743E"/>
+    <!-- Upper Shelf 2 -->
+    <polygon points="180,202 560,154 620,180 240,228" fill="#E8D2B8"/>
+    <polygon points="180,202 240,228 240,246 180,220" fill="#C68B59"/>
+    <polygon points="240,228 620,180 620,198 240,246" fill="#B5743E"/>
+    <!-- Lower Built-in Cabinet -->
+    <polygon points="160,305 560,252 640,286 240,340" fill="#EEDBC5"/>
+    <polygon points="160,305 240,340 240,445 160,410" fill="#C68B59"/>
+    <polygon points="240,340 640,286 640,392 240,445" fill="#D59B6A"/>
+    <!-- Cabinet Door Lines -->
+    <line x1="373" y1="322" x2="373" y2="427" stroke="#2C221E" stroke-width="2"/>
+    <line x1="506" y1="304" x2="506" y2="409" stroke="#2C221E" stroke-width="2"/>
+  </g>
+  <!-- Dimension Callouts -->
+  <g stroke="#4A5D4E" stroke-width="1.6" stroke-dasharray="5 4">
+    <line x1="240" y1="466" x2="640" y2="412"/>
+    <line x1="665" y1="286" x2="665" y2="392"/>
+  </g>
+  <rect x="380" y="428" width="142" height="28" rx="14" fill="#4A5D4E"/>
+  <text x="451" y="446" text-anchor="middle" fill="#F7F4EF" font-family="ui-monospace, monospace" font-size="13" font-weight="700">W 2400 mm</text>
+  <rect x="34" y="28" width="178" height="32" rx="16" fill="#2C221E"/>
+  <text x="123" y="49" text-anchor="middle" fill="#F7F4EF" font-family="ui-sans-serif, sans-serif" font-size="13" font-weight="700">3D RENDER · SPEC</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg width="800" height="520" viewBox="0 0 800 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="520" fill="#F7F4EF"/>
+  <g stroke="#DDD3C5" stroke-width="1" opacity="0.7">
+    <path d="M0 100H800M0 200H800M0 300H800M0 400H800"/>
+    <path d="M160 0V520M320 0V520M480 0V520M640 0V520"/>
+  </g>
+  <!-- 3D Mortise & Tenon Stool -->
+  <g stroke="#2C221E" stroke-width="2.5" stroke-linejoin="round">
+    <polygon points="250,175 450,135 550,185 350,225" fill="#EBD7BE"/>
+    <polygon points="250,175 350,225 350,250 250,200" fill="#C68B59"/>
+    <polygon points="350,225 550,185 550,210 350,250" fill="#B5743E"/>
+    <polygon points="275,212 300,225 280,420 255,405" fill="#C68B59"/>
+    <polygon points="350,250 375,260 360,445 335,435" fill="#D59B6A"/>
+    <polygon points="505,218 530,205 550,395 525,408" fill="#B5743E"/>
+  </g>
+  <rect x="34" y="28" width="178" height="32" rx="16" fill="#2C221E"/>
+  <text x="123" y="49" text-anchor="middle" fill="#F7F4EF" font-family="ui-sans-serif, sans-serif" font-size="13" font-weight="700">3D RENDER · JOINERY</text>
+</svg>

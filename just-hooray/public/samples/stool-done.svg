@@ -1,0 +1,10 @@
+<svg width="800" height="520" viewBox="0 0 800 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="520" fill="#F4EDE2"/>
+  <!-- Finished Ash Wood Bench & Stool -->
+  <rect x="210" y="210" width="380" height="32" rx="10" fill="#C68B59" stroke="#2C221E" stroke-width="2"/>
+  <path d="M265 242L235 425H268L298 242H265Z" fill="#B5743E" stroke="#2C221E" stroke-width="2"/>
+  <path d="M535 242L565 425H532L502 242H535Z" fill="#B5743E" stroke="#2C221E" stroke-width="2"/>
+  <rect x="274" y="340" width="252" height="16" rx="4" fill="#D4A373" stroke="#2C221E" stroke-width="2"/>
+  <rect x="34" y="28" width="184" height="32" rx="16" fill="#4A5D4E"/>
+  <text x="126" y="49" text-anchor="middle" fill="#F7F4EF" font-family="ui-sans-serif, sans-serif" font-size="13" font-weight="700">학원 실습 · 장부맞춤 스툴</text>
+</svg>
